@@ -42,5 +42,3 @@ Standard library only
 
 MIT License © 2025 Gregory Dearing
 
-----
-
